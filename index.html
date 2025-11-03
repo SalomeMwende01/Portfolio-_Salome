@@ -7,9 +7,9 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     </head>
     <body>  
-    <header>
-        <!-- Navigation bar -->
-        <div id="grid-container"> 
+
+<!-- Navigation bar -->
+    <header id="grid-container"> 
         <div id="navbar">
             <nav>
                 <a href="#home">Home</a>
@@ -20,10 +20,10 @@
             </nav>
         </div>
     </header>
-    <section>
-        <!-- Home Page -->
-         <div id="grid-container"> 
-            <div id="home">
+    
+<!-- Home Page -->
+    <section id="grid-container"> 
+        <div id="home">
             <div>
                 <p>Hello, I'm</p>
                 <h1>Salome Mwende</h1>
@@ -35,104 +35,99 @@
             <div>
                 <img src="assets/profile.jpeg" alt="Proflile picture"/>
             </div>
+        </div>
+    </section>
+
+<!-- About Page -->
+    <section id="grid-container"> 
+        <div id="about">
+            <div>
+                <h1>About Me</h1>
+                <P>I'm a passionate developer exploring the world of web development, I'm currently studying HTML, CSS and Python to build creative, functional, and user-friendly digital experiences.</P>
+            </div> 
+            <div>
+                <h3>Development</h3>
+                <p>Building responsive and performing web applications.</p>
+            </div>
+            <div>
+                <h3>Performance</h3>
+                <p>Optimizing applications for speed and efficiency without compromising quality.</p>
+            </div>
+            <div>
+                <h3>Backend Development</h3>
+                <p> Creating robust APIs and database architectures for scalable applications.</p>
+            </div>
+            <div>
+                <h3>Web Technologies</h3>
+                <p>Expertise in modern web frameworks, tools and best practices.</p>
+            </div>
+            <div>
+                <h3>Mobile First</h3>
+                <p>Designing and developing mobile-responsive experiences that work everywhere.</p>
+            </div>
+            <div>
+                <button>Show More Skills</button>
+            </div>
+            <div>
+                <h3>My Journey</h3>
+                <p>I started learning programming out of curiosity about how websites and applications work. I'm focused on building small pojects that strengthen my front-end and programming skills. I'm currently taking HTML, CSS and Python with the emobilis.</p>
             </div>
         </div>
     </section>
-    <section>
-        <!-- About Page -->
-        <div id="grid-container"> 
-            <div id="about">
-                <div>
-                    <h1>About Me</h1>
-                    <P>I'm a passionate developer exploring the world of web development, I'm currently studying HTML, CSS and Python to build creative, functional, and user-friendly digital experiences.</P>
-                </div> 
-                <div>
-                    <h3>Development</h3>
-                    <p>Building responsive and performing web applications.</p>
-                </div>
-                <div>
-                    <h3>Performance</h3>
-                    <p>Optimizing applications for speed and efficiency without compromising quality.</p>
-                </div>
-                <div>
-                    <h3>Backend Development</h3>
-                    <p> Creating robust APIs and database architectures for scalable applications.</p>
-                </div>
-                <div>
-                    <h3>Web Technologies</h3>
-                    <p>Expertise in modern web frameworks, tools and best practices.</p>
-                </div>
-                <div>
-                    <h3>Mobile First</h3>
-                    <p>Designing and developing mobile-responsive experiences that work everywhere.</p>
-                </div>
-                <div>
-                    <button>Show More Skills</button>
-                </div>
-                <div>
-                    <h3>My Journey</h3>
-                    <p>I started learning programming out of curiosity about how websites and applications work. I'm focused on building small pojects that strengthen my front-end and programming skills. I'm currently taking HTML, CSS and Python with the emobilis.</p>
-                </div>
+    
+<!-- Projects Page -->
+    <section id="grid-container"> 
+        <div id="projects">
+            <div>
+                <h1>My Projects</h1  >
+                <p>Here are some of my recent projects that showcase my skills and passion for creating exceptional digital experiences.</p>
+            </div>
+            <div>
+                <h3>Portfolio website</h3>
+                <p>A personal Website I designed to showcase my work and learning progress. Built with HTML, CSS and a touch of Javascript for interactivity.</p>
+                <button>code</button>
+            </div>
+            <div>
+                <h3>Quiz-Game</h3>
+                <p>A simple quiz application built in HTML, CSS and JS that tests users with random questions.</p>
+                <button>code</button>  
+            </div>
+            <div>
+                <h3>E-Commerce Platform</h3>
+                <p>
+                     A modern e-commerce solution with real-time inventory management and seamless checkout experience using React, Node.js Stripe.
+                </p>
+                <button>code</button>
             </div>
         </div>
     </section>
-    <section>
-        <!-- Projects Page -->
-        <div id="grid-container"> 
-            <div id="projects">
-                <div>
-                    <h1>My Projects</h1  >
-                    <p>Here are some of my recent projects that showcase my skills and passion for creating exceptional digital experiences.</p>
-                </div>
-                <div>
-                    <h3>Portfolio website</h3>
-                    <p>A personal Website I designed to showcase my work and learning progress. Built with HTML, CSS and a touch of Javascript for interactivity.</p>
-                    <button>code</button>
-                </div>
-                <div>
-                    <h3>Quiz-Game</h3>
-                    <p>A simple quiz application built in HTML, CSS and JS that tests users with random questions.</p>
-                    <button>code</button>  
-                </div>
-                <div>
-                    <h3>E-Commerce Platform</h3>
-                    <p>
-                        A modern e-commerce solution with real-time inventory management and seamless checkout experience using React, Node.js Stripe.
-                    </p>
-                    <button>code</button>
-                </div>
+    
+<!-- Contact Page -->
+    <section id="grid-container"> 
+        <div id="contact">
+            <div>
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind or just want to say hello? Feel free to reach out. I'd love to hear from you!</p>
             </div>
-        </div>
-    </section>
-    <section>
-        <!-- Contact Page -->
-         <div id="grid-container"> 
-            <div id="contact">
-                <div>
-                    <h2>Get In Touch</h2>
-                    <p>Have a project in mind or just want to say hello? Feel free to reach out. I'd love to hear from you!</p>
-                </div>
-                <div>
-                    <form>
-                        <input type="text" placeholder="Your Name" name="full_name" />
-                        <input type="email" placeholder="Your Email" name="email"/>
-                        <input type ="number" placeholder="Phone Number" name="phone_number"
-                        />
-                        <input type="text" placeholder="Your Message" name="message"/>
-                        <input type="submit" value="submit"/>
-                    </form>
-                </div>
-                <div>
-                    <h3>Connect With Me</h3>
-                    <button onclick="window.open('https://github.com/SalomeMwende01', '_blank')">Github</button>
-                    <button>linkedIn</button>
-                    <button>Twitter</button>
-                    <button>Email</button>
-                </div>
-                <div>
-                    <h3>Let's Work Together</h3>
-                    <o>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Whether you have a question or just want to connect, feel free to reahc out.</o>
-                </div>
+            <div>
+                <form>
+                    <input type="text" placeholder="Your Name" name="full_name" />
+                    <input type="email" placeholder="Your Email" name="email"/>
+                    <input type ="number" placeholder="Phone Number" name="phone_number"/>
+                    <input type="text" placeholder="Your Message" name="message"/>
+                    <input type="submit" value="submit"/>
+                </form>
+            </div>
+            <div>
+                <h3>Connect With Me</h3>
+                <button onclick="window.open('https://github.com/SalomeMwende01', '_blank')">Github</button>
+                <button>linkedIn</button>
+                <button>Twitter</button>
+                <button>Email</button>
+            </div>
+            <div>
+                <h3>Let's Work Together</h3>
+                <o>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Whether you have a question or just want to connect, feel free to reahc out.</o>
             </div>
         </div>
     </section>
